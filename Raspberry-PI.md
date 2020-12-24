@@ -1,0 +1,2 @@
+APT:
+Debian-based Linux systems use a piece of software called APT to manage installation and updates of software on your computer. APT uses security certificates, so you always know that the software you are downloading is from a legitimate source, and these certificates require that your computer’s clock is set to the correct time.
