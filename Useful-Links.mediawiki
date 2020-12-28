@@ -1,3 +1,6 @@
+Increase the size of Virtual Machine:
+https://www.howtogeek.com/124622/how-to-enlarge-a-virtual-machines-disk-in-virtualbox-or-vmware/#:~:text=Once%20GParted%20is%20booted%2C%20right,space%20you%20want%20to%20use.
+
 GCC Installation on Ubuntu Command Line:
 https://linuxize.com/post/how-to-install-gcc-compiler-on-ubuntu-18-04/ 
 
