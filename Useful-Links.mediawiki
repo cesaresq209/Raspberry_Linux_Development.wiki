@@ -11,3 +11,19 @@ https://linuxize.com/post/how-to-install-gcc-compiler-on-ubuntu-18-04/
 Wimp: https://www.gimp.org/tutorials/
 
 wireframe: https://wireframe.raspberrypi.org/books/code-the-classics1
+
+AstorPi: https://astro-pi.org/
+
+Weather station: https://projects.raspberrypi.org/en/projects/build-your-own-weather-station
+
+Linux Commands: https://www.raspberrypi.org/documentation/linux/usage/commands.md
+
+APT: https://www.raspberrypi.org/documentation/linux/software/apt.md
+
+Updating and upgrading Raspberry PI OS: https://www.raspberrypi.org/documentation/raspbian/updating.md
+
+Securing your Raspberry: https://www.raspberrypi.org/documentation/configuration/security.md
+
+Get safe: https://www.childnet.com/blog/get-safe-online-week1
+
+Pac-man treasure terminal: https://projects.raspberrypi.org/en/projects/pacman-terminal
