@@ -27,3 +27,5 @@ Securing your Raspberry: https://www.raspberrypi.org/documentation/configuration
 Get safe: https://www.childnet.com/blog/get-safe-online-week1
 
 Pac-man treasure terminal: https://projects.raspberrypi.org/en/projects/pacman-terminal
+
+GNOME Personalization: https://wiki.gnome.org/Personalization
