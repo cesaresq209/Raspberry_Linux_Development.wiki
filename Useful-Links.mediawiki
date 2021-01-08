@@ -29,3 +29,5 @@ Get safe: https://www.childnet.com/blog/get-safe-online-week1
 Pac-man treasure terminal: https://projects.raspberrypi.org/en/projects/pacman-terminal
 
 GNOME Personalization: https://wiki.gnome.org/Personalization
+
+Linux command line book: http://linuxcommand.org/tlcl.php
