@@ -33,3 +33,5 @@ GNOME Personalization: https://wiki.gnome.org/Personalization
 Linux command line book: http://linuxcommand.org/tlcl.php
 
 Help Ubuntu: https://help.ubuntu.com/
+
+GCC install on R PI: https://solarianprogrammer.com/2017/12/08/raspberry-pi-raspbian-install-gcc-compile-cpp-17-programs/
