@@ -1,11 +1,17 @@
-Yocto Quick Build:
+Quick Build:
 https://docs.yoctoproject.org/brief-yoctoprojectqs/index.html 
 
 Developer´s Screencast:
 https://vimeo.com/36450321 
+
+Development Tasks Manual:
+https://docs.yoctoproject.org/dev-manual/index.html
 
 Overview and Concepts Manual:
 https://docs.yoctoproject.org/overview-manual/index.html 
 
 Presentations and Videos:
 https://www.yoctoproject.org/learn/presentation-videos/
+
+Transitioning to a custom environment for systems development:
+https://docs.yoctoproject.org/transitioning-to-a-custom-environment.html#transitioning-to-a-custom-environment-for-systems-development
