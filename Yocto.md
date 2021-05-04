@@ -18,4 +18,4 @@ https://docs.yoctoproject.org/transitioning-to-a-custom-environment.html#transit
 
 Layers:
 * Open Embedded: https://layers.openembedded.org/layerindex/branch/master/layers/
-* Yocto:https: https://www.yoctoproject.org/software-overview/layers/
+* Yocto: https://www.yoctoproject.org/software-overview/layers/
