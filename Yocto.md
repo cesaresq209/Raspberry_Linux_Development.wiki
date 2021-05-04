@@ -10,6 +10,9 @@ https://docs.yoctoproject.org/dev-manual/index.html
 Overview and Concepts Manual:
 https://docs.yoctoproject.org/overview-manual/index.html 
 
+BSP Developer´s Guide:
+https://docs.yoctoproject.org/bsp-guide/index.html 
+
 Presentations and Videos:
 https://www.yoctoproject.org/learn/presentation-videos/
 
