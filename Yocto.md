@@ -19,6 +19,9 @@ https://www.yoctoproject.org/learn/presentation-videos/
 Transitioning to a custom environment for systems development:
 https://docs.yoctoproject.org/transitioning-to-a-custom-environment.html#transitioning-to-a-custom-environment-for-systems-development
 
+Yocto Repositories:
+https://git.yoctoproject.org/cgit/cgit.cgi/ 
+
 Layers:
 * Open Embedded: https://layers.openembedded.org/layerindex/branch/master/layers/
 * Yocto: https://www.yoctoproject.org/software-overview/layers/
