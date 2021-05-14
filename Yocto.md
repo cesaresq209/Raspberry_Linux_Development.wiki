@@ -1,6 +1,9 @@
 Quick Build:
 https://docs.yoctoproject.org/brief-yoctoprojectqs/index.html 
 
+Create and Add Recipe:
+https://www.wolfssl.com/docs/yocto-openembedded-recipe-guide/
+
 Developer´s Screencast:
 https://vimeo.com/36450321 
 
