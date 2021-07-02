@@ -22,6 +22,9 @@ https://www.yoctoproject.org/learn/presentation-videos/
 Transitioning to a custom environment for systems development:
 https://docs.yoctoproject.org/transitioning-to-a-custom-environment.html#transitioning-to-a-custom-environment-for-systems-development
 
+NXP Yocto Guide:
+https://www.nxp.com/docs/en/user-guide/IMXLXYOCTOUG.pdf 
+
 Yocto Repositories:
 https://git.yoctoproject.org/cgit/cgit.cgi/ 
 
