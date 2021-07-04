@@ -30,4 +30,5 @@ https://git.yoctoproject.org/cgit/cgit.cgi/
 
 Layers:
 * Open Embedded: https://layers.openembedded.org/layerindex/branch/master/layers/
-* Yocto: https://www.yoctoproject.org/software-overview/layers/
+* Yocto Compatible Layers: https://www.yoctoproject.org/software-overview/layers/
+* Yocto Project Layers: https://git.yoctoproject.org/cgit/cgit.cgi/
