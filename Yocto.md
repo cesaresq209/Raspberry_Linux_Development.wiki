@@ -31,11 +31,8 @@
 - Presentations and Videos: https://www.yoctoproject.org/learn/presentation-videos/
 - Transitioning to a custom environment for systems development: https://docs.yoctoproject.org/transitioning-to-a-custom-environment.html#transitioning-to-a-custom-environment-for-systems-development
 - NXP Yocto Guide: https://www.nxp.com/docs/en/user-guide/IMXLXYOCTOUG.pdf 
-
-Yocto Repositories:
-https://git.yoctoproject.org/cgit/cgit.cgi/ 
-
-Layers:
-* Open Embedded: https://layers.openembedded.org/layerindex/branch/master/layers/
-* Yocto Compatible Layers: https://www.yoctoproject.org/software-overview/layers/
-* Yocto Project Layers: https://git.yoctoproject.org/cgit/cgit.cgi/
+- Yocto Repositories: https://git.yoctoproject.org/cgit/cgit.cgi/ 
+- Layers:
+    * Open Embedded: https://layers.openembedded.org/layerindex/branch/master/layers/
+    * Yocto Compatible Layers: https://www.yoctoproject.org/software-overview/layers/
+    * Yocto Project Layers: https://git.yoctoproject.org/cgit/cgit.cgi/
