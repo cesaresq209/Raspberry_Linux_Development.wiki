@@ -9,11 +9,11 @@
 - QA
 
 **Tips:**
--Use Git as version control system.
--Use a pre-built toolchain that contains the software stack itself.
--Keep your cross-development toolchains updated.
--Keep the core system unchanged as much as possible and do your work in layers on top of the core system.
--Your system should have at least 50 Gbytes of free disk space for building images.
+- Use Git as version control system.
+- Use a pre-built toolchain that contains the software stack itself.
+- Keep your cross-development toolchains updated.
+- Keep the core system unchanged as much as possible and do your work in layers on top of the core system.
+- Your system should have at least 50 Gbytes of free disk space for building images.
 
 **Commands:**
 - bitbake-layers create-layer "layer-name": Create a new layer with basic folder and recipe examples.
