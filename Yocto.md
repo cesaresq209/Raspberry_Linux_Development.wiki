@@ -1,3 +1,27 @@
+**Roles:**
+- Application Development
+- Core Development (Operating System Image):
+	- Kernel
+	- Image Configuration
+- BSP Development
+- Build Engineer
+- Test Engineer
+- QA
+
+**Tips:**
+-Use Git as version control system.
+-Use a pre-built toolchain that contains the software stack itself.
+-Keep your cross-development toolchains updated.
+-Keep the core system unchanged as much as possible and do your work in layers on top of the core system.
+-Your system should have at least 50 Gbytes of free disk space for building images.
+
+**Commands:**
+- bitbake-layers create-layer "layer-name": Create a new layer with basic folder and recipe examples.
+- IMAGE_INSTALL += " package ": Add packages into an image.
+- IMAGE_INSTALL_append = " package" (Space before quote is required): Appends something to IMAGE_INSTALL
+- IMAGE_FEATURES: Pre setup groups of settings and packages that can be installed in an image.
+
+**Links**
 Quick Build:
 https://docs.yoctoproject.org/brief-yoctoprojectqs/index.html 
 
